@@ -1,7 +1,3 @@
-Welcome to the latihan 
-Tentu! Berikut contoh draft halaman wiki yang spesifik untuk **Aldy Iqbal Syafruddin**, berdasarkan gaya umum penulisan wiki (seperti Wikipedia), dengan struktur yang dapat disesuaikan dan diperluas:
-
----
 
 🧑‍💻 Aldy Iqbal Syafruddin
 
